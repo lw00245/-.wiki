@@ -1,2 +1,10 @@
+# 工程相关  
 - 一些和爬虫相关的资料  
 https://www.jianshu.com/p/5b710cc25f81  
+
+# 深度学习相关  
+- 梯度才将（gradient clipping） 
+http://wulc.me/2018/05/01/%E6%A2%AF%E5%BA%A6%E8%A3%81%E5%89%AA%E5%8F%8A%E5%85%B6%E4%BD%9C%E7%94%A8/  
+
+# 机器学习相关  
+
