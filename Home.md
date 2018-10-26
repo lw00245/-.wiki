@@ -10,6 +10,8 @@ http://wulc.me/2018/05/01/%E6%A2%AF%E5%BA%A6%E8%A3%81%E5%89%AA%E5%8F%8A%E5%85%B6
 http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/  
 https://ifding.github.io/2018/05/24/1d-2d-and-3d-convolutions-in-cnn/  
 
+# gitlab 开发相关  
+https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000 （廖雪峰的博客）
 # 机器学习相关  
 
 
