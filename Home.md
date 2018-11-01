@@ -18,6 +18,13 @@ https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b
 [python合并字典](https://stackoverflow.com/questions/10461531/merge-and-sum-of-two-dictionaries)  
 [numpy array移位](https://stackoverflow.com/questions/30262736/fastest-way-to-shift-a-numpy-array)  
 
+# 前端相关  
+- 各种图谱前端模板  
+http://bl.ocks.org/d3noob/5155181  
+http://bl.ocks.org/d3noob/5141278  
+http://bl.ocks.org/norrs/2883411  
+http://jsfiddle.net/LUrKR/  
+https://bl.ocks.org/mbostock/3750558
 
 # 机器学习相关   
 
