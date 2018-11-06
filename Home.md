@@ -28,6 +28,8 @@ https://bl.ocks.org/mbostock/3750558
 
 # 机器学习相关   
 
+# nlp  
+slot filling using grammar（context based or free grammar）
 
 
 
