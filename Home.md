@@ -35,6 +35,8 @@ https://bl.ocks.org/mbostock/3750558
 # nlp  
 [nlp的一些code建议和slides](http://newsletter.ruder.io/issues/ml-on-code-understanding-rnns-deep-latent-variable-models-writing-code-for-nlp-research-quo-vadis-nlp-democratizing-ai-ml-cheatsheets-spinning-up-in-deep-rl-papers-with-code-unsupervised-mt-multilingual-bert-graph-networks-automl-139978?from=timeline)  
 slot filling using grammar（context based or free grammar）  
+[关于nlp的知乎博客](https://juejin.im/user/57c3970f79bc440063e58518)  
+
 
 
 
