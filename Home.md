@@ -34,6 +34,8 @@ http://jsfiddle.net/LUrKR/
 https://bl.ocks.org/mbostock/3750558
 
 # 机器学习相关   
+- 强化学习视频教程    
+https://www.youtube.com/watch?v=isxzsAelQX0  
 
 # nlp  
 [nlp的一些code建议和slides](http://newsletter.ruder.io/issues/ml-on-code-understanding-rnns-deep-latent-variable-models-writing-code-for-nlp-research-quo-vadis-nlp-democratizing-ai-ml-cheatsheets-spinning-up-in-deep-rl-papers-with-code-unsupervised-mt-multilingual-bert-graph-networks-automl-139978?from=timeline)  
