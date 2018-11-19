@@ -6,6 +6,10 @@ https://www.jianshu.com/p/5b710cc25f81
 - 梯度裁剪（gradient clipping） 
 http://wulc.me/2018/05/01/%E6%A2%AF%E5%BA%A6%E8%A3%81%E5%89%AA%E5%8F%8A%E5%85%B6%E4%BD%9C%E7%94%A8/  
 
+- 精彩的minpy ，陈tianqi ，也是王益老师说的架构吧  
+https://minpy.readthedocs.io/en/latest/  
+
+
 - convolution for nlp  
 http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/  
 https://ifding.github.io/2018/05/24/1d-2d-and-3d-convolutions-in-cnn/  
