@@ -47,6 +47,8 @@ slot filling using grammar（context based or free grammar）
 [关于nlp的知乎博客](https://juejin.im/user/57c3970f79bc440063e58518)  
 
 # python  
-[python  magic function usage](https://rszalski.github.io/magicmethods/#context)  
+- [python  magic function usage](https://rszalski.github.io/magicmethods/#context)  
+- [python tips](http://book.pythontips.com/en/latest/context_managers.html)  
+
 
 
