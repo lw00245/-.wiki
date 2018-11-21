@@ -49,6 +49,9 @@ slot filling using grammar（context based or free grammar）
 # python  
 - [python  magic function usage](https://rszalski.github.io/magicmethods/#context)  
 - [python tips](http://book.pythontips.com/en/latest/context_managers.html)  
+- [元类](http://blog.jobbole.com/21351/)   
+- [hook钩子](https://blog.csdn.net/mybigkid/article/details/78383898?utm_source=debugrun&utm_medium=referral)  
+
 
 
 
