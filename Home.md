@@ -55,6 +55,8 @@ slot filling using grammar（context based or free grammar）
 - [虚拟环境 廖雪峰](https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000/001432712108300322c61f256c74803b43bfd65c6f8d0d0000)   
 - [realpython 关于python编程的一些小trick和教程](https://realpython.com/)   
 - [中文python 魔术函数教程](https://pycoders-weekly-chinese.readthedocs.io/en/latest/issue6/a-guide-to-pythons-magic-methods.html)  
+- [中文魔术函数](https://www.cnblogs.com/pyxiaomangshe/p/7927540.html)  
+
 
 
 
