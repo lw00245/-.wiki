@@ -53,6 +53,8 @@ slot filling using grammar（context based or free grammar）
 - [hook钩子](https://blog.csdn.net/mybigkid/article/details/78383898?utm_source=debugrun&utm_medium=referral)  
 - [虚拟环境](https://virtualenv.pypa.io/en/latest/)  
 - [虚拟环境 廖雪峰](https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000/001432712108300322c61f256c74803b43bfd65c6f8d0d0000)   
+- [realpython 关于python编程的一些小trick和教程](https://realpython.com/)   
+
 
 
 
