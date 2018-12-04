@@ -57,6 +57,8 @@ slot filling using grammar（context based or free grammar）
 - [中文python 魔术函数教程](https://pycoders-weekly-chinese.readthedocs.io/en/latest/issue6/a-guide-to-pythons-magic-methods.html)  
 - [中文魔术函数](https://www.cnblogs.com/pyxiaomangshe/p/7927540.html)  
 
+# 内存模型   
+- [内存模型介绍](https://blog.csdn.net/h674174380/article/details/75453750)  
 
 
 
