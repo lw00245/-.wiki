@@ -58,7 +58,15 @@ slot filling using grammar（context based or free grammar）
 - [中文魔术函数](https://www.cnblogs.com/pyxiaomangshe/p/7927540.html)  
 
 # 内存模型   
-- [内存模型介绍](https://blog.csdn.net/h674174380/article/details/75453750)  
+- [内存模型介绍](https://blog.csdn.net/h674174380/article/details/75453750)    
+
+# gpu and python  
+[numba](https://numba.pydata.org/numba-doc/latest/user/5minguide.html)   
+[numba jit mode](https://zhuanlan.zhihu.com/p/27152060)  
+[cupy](https://docs-cupy.chainer.org/en/stable/tutorial/basic.html)   
+
+
+
 
 
 
