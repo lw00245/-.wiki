@@ -72,6 +72,9 @@ http://andymiller.github.io/2016/10/02/natural_gradient_bbvi.html
 # pu learning  
 https://www.cs.uic.edu/~liub/NSF/PSC-IIS-0307239.html(单分类问题)  
 
+# 变分推断的目的（也对，带着整体性来看待问题就会好很多，这个事情一定要想明白！！！！）   
+https://www.cnblogs.com/yifdu25/p/8181185.html  
+
   
 
 
