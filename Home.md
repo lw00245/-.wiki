@@ -69,6 +69,12 @@ slot filling using grammar（context based or free grammar）
 http://andymiller.github.io/2016/10/02/natural_gradient_bbvi.html  
 
 
+# pu learning  
+https://www.cs.uic.edu/~liub/NSF/PSC-IIS-0307239.html(单分类问题)  
+
+  
+
+
 
 
 
