@@ -65,6 +65,9 @@ slot filling using grammar（context based or free grammar）
 [numba jit mode](https://zhuanlan.zhihu.com/p/27152060)  
 [cupy](https://docs-cupy.chainer.org/en/stable/tutorial/basic.html)   
 
+# varitional inference  
+http://andymiller.github.io/2016/10/02/natural_gradient_bbvi.html  
+
 
 
 
