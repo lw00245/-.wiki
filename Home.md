@@ -9,6 +9,8 @@ http://wulc.me/2018/05/01/%E6%A2%AF%E5%BA%A6%E8%A3%81%E5%89%AA%E5%8F%8A%E5%85%B6
 - 精彩的minpy ，陈tianqi ，也是王益老师说的架构吧  
 https://minpy.readthedocs.io/en/latest/  
 
+- keras early stopping save model usage  
+https://www.kaggle.com/cbryant/keras-cnn-with-pseudolabeling-0-1514-lb/  
 
 - convolution for nlp  
 http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/  
