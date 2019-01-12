@@ -19,6 +19,10 @@ http://www.joshuakim.io/understanding-how-convolutional-neural-network-cnn-perfo
 - convolution for cv  
 [采样的讲解](https://blog.csdn.net/stf1065716904/article/details/78450997)  
 
+- policy gradient 
+[policy gradient 的讲解](https://medium.com/@jonathan_hui/rl-policy-gradients-explained-9b13b688b146)   
+
+
 
 # gitlab 开发相关  
 https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000 （廖雪峰的博客） 
