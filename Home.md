@@ -80,6 +80,7 @@ https://www.cs.uic.edu/~liub/NSF/PSC-IIS-0307239.html(单分类问题)
 
 # 变分推断的目的（也对，带着整体性来看待问题就会好很多，这个事情一定要想明白！！！！）   
 https://www.cnblogs.com/yifdu25/p/8181185.html  
+https://ermongroup.github.io/cs228-notes/extras/vae/  
 
   
 
