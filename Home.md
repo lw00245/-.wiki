@@ -34,6 +34,8 @@ https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b
 [numpy array移位](https://stackoverflow.com/questions/30262736/fastest-way-to-shift-a-numpy-array)  
 [sns画图小工具](https://seaborn.pydata.org/tutorial.html)  
 [王益著名大神的blog](https://zhuanlan.zhihu.com/occamrazor)  
+[swig numpy](https://scipy-cookbook.readthedocs.io/items/SWIG_NumPy_examples.html)  
+
   
 # 前端相关  
 - 各种图谱前端模板  
