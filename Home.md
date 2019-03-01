@@ -85,6 +85,8 @@ https://www.cnblogs.com/yifdu25/p/8181185.html
 https://ermongroup.github.io/cs228-notes/extras/vae/  
 https://www.jiqizhixin.com/articles/2017-09-06-11   
 
+# python  下划线 的物理含义  
+https://zhuanlan.zhihu.com/p/36173202   
 
   
 
