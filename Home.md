@@ -88,6 +88,10 @@ https://www.jiqizhixin.com/articles/2017-09-06-11
 # python  下划线 的物理含义  
 https://zhuanlan.zhihu.com/p/36173202   
 
+# 不错的一个东西 python swig stl关系的  
+http://note.qidong.name/2018/03/swig-stl-to-python/  
+
+
   
 
 
