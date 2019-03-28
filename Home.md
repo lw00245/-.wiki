@@ -22,6 +22,8 @@ http://www.joshuakim.io/understanding-how-convolutional-neural-network-cnn-perfo
 - policy gradient 
 [policy gradient 的讲解](https://medium.com/@jonathan_hui/rl-policy-gradients-explained-9b13b688b146)   
 
+- tensorflow mf 算法  
+[tf mf](http://nowave.it/factorization-machines-with-tensorflow.html)   
 
 
 # gitlab 开发相关  
