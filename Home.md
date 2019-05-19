@@ -25,6 +25,9 @@ http://www.joshuakim.io/understanding-how-convolutional-neural-network-cnn-perfo
 - tensorflow mf 算法  
 [tf mf](http://nowave.it/factorization-machines-with-tensorflow.html)   
 
+- pytorch dynmic graph解释  
+https://zhuanlan.zhihu.com/p/33378444  
+
 
 # gitlab 开发相关  
 https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000 （廖雪峰的博客） 
