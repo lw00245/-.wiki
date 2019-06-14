@@ -1,6 +1,9 @@
 # 工程相关  
 - 一些和爬虫相关的资料  
 https://www.jianshu.com/p/5b710cc25f81  
+- crontab具体使用方法  
+https://linuxtools-rst.readthedocs.io/zh_CN/latest/tool/crontab.html  
+
 
 # 深度学习相关  
 - 梯度裁剪（gradient clipping） 
