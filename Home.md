@@ -31,6 +31,10 @@ http://www.joshuakim.io/understanding-how-convolutional-neural-network-cnn-perfo
 - pytorch dynmic graph解释  
 https://zhuanlan.zhihu.com/p/33378444  
 
+-机器翻译文档  
+http://opennmt.net/OpenNMT/translation/beam_search/  
+
+
 
 # gitlab 开发相关  
 https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000 （廖雪峰的博客） 
