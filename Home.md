@@ -62,6 +62,9 @@ https://bl.ocks.org/mbostock/3750558
 # 机器学习相关   
 - 强化学习视频教程    
 https://www.youtube.com/watch?v=isxzsAelQX0  
+- em算法的通俗解释  
+https://www.zhihu.com/question/27976634  
+
 
 - variance and bias 教程  
 https://web.engr.oregonstate.edu/~tgd/classes/534/slides/part9.pdf  
