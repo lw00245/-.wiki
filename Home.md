@@ -112,6 +112,10 @@ https://zhuanlan.zhihu.com/p/36173202
 # 不错的一个东西 python swig stl关系的  
 http://note.qidong.name/2018/03/swig-stl-to-python/  
 
+# meta learning  
+https://lilianweng.github.io/lil-log/2018/11/30/meta-learning.html  
+
+
 
   
 
